@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+/* Navbar */
+.topbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center everything */
+  padding: 15px 30px;
+  background: #f9f9f9;
+}
+
+/* Center Logo */
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.logo h2 {
+  margin: 0;
+  color: #c2185b;
+}
+
+.logo span {
+  font-size: 12px;
+  color: gray;
+}
+
+/* Keep menu on right */
+.menu {
+  margin-left: auto;
+}
+
+.menu a {
+  margin: 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+/* Hero */
+.hero {
+  height: 90vh; /* full screen look */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  /* Background Image */
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("hospital.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+}
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Sections */
+.section {
+  text-align: center;
+  padding: 30px;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  margin: 5px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  background: #e91e63;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Grid */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: #f1f6ff;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}

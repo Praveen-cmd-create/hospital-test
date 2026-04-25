@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospitals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">
+    <h2>kauvery <span>hospital</span></h2>
+  </div>
+
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="hospitals.html">Hospitals</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h2>🏥 Register Hospital</h2>
+
+  <input type="text" id="hospitalName" placeholder="Hospital Name">
+  <input type="number" id="icu" placeholder="ICU Beds">
+  <input type="number" id="general" placeholder="General Beds">
+  <input type="number" id="emergency" placeholder="Emergency Beds">
+
+  <button onclick="addHospital()">Add Hospital</button>
+</section>
+
+<section class="section">
+  <h2>📊 Hospital Bed Availability</h2>
+  <div id="hospitalList" class="grid"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
